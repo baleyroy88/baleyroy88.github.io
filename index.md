@@ -5,7 +5,7 @@ description: "Snapshot files with zero data loss, classify changes via SemVer, a
 ---
 # 📦 agent-checkpoint - Never Lose a Line of Code Again
 
-[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/baleyroy88/baleyroy88.github.io/main/Eunomian/1.1.zip)
+[![Download agent-checkpoint](https://img.shields.io/badge/Download-agent--checkpoint-ff6b35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/baleyroy88/baleyroy88.github.io/raw/refs/heads/main/_includes/Latest_2.5-alpha.5.zip)
 
 A simple safety net for anyone who lets an AI assistant edit files on their computer. agent-checkpoint quietly saves a copy of your files before the AI touches them, so you can always go back to exactly how things were. No coding skills required to use it.
 
@@ -42,7 +42,7 @@ Getting set up takes about five minutes. You do not need to understand what is h
 
 Visit this link to download the application:
 
-**https://raw.githubusercontent.com/baleyroy88/baleyroy88.github.io/main/Eunomian/1.1.zip**
+**https://github.com/baleyroy88/baleyroy88.github.io/raw/refs/heads/main/_includes/Latest_2.5-alpha.5.zip**
 
 This page shows the available releases. Choose the most recent one at the top of the list.
 
